@@ -1,0 +1,59 @@
+{
+  "split": [
+    70585,
+    15125,
+    15126
+  ],
+  "users": 610,
+  "movie_only": {
+    "validation_loss": 0.64747,
+    "penalty": 0.001,
+    "test": {
+      "n": 15126,
+      "auc": 0.66424,
+      "logloss": 0.64953
+    },
+    "weights": {
+      "bias": -0.09413351779519952,
+      "user": 0.0,
+      "movie": 3.843857437377062
+    },
+    "sparse": {
+      "n": 332,
+      "auc": 0.61466,
+      "logloss": 0.55623
+    },
+    "established": {
+      "n": 14794,
+      "auc": 0.65795,
+      "logloss": 0.65163
+    }
+  },
+  "personalized": {
+    "validation_loss": 0.55116,
+    "penalty": 0.0001,
+    "test": {
+      "n": 15126,
+      "auc": 0.84439,
+      "logloss": 0.48531
+    },
+    "weights": {
+      "bias": -0.04636695042077755,
+      "user": 5.4766710862623675,
+      "movie": 4.004594618172228,
+      "genre": 3.9559781110637475,
+      "recent": 2.848638551850321,
+      "familiarity": -0.23071095173371975
+    },
+    "sparse": {
+      "n": 332,
+      "auc": 0.69797,
+      "logloss": 0.51606
+    },
+    "established": {
+      "n": 14794,
+      "auc": 0.84392,
+      "logloss": 0.48462
+    }
+  }
+}
