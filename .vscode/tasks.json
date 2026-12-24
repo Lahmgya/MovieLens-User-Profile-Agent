@@ -1,0 +1,59 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Agent 真实模型演示",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "demo.py"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "训练与评估",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "main.py"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "查询用户画像",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "assistant.py",
+        "--user",
+        "${input:uid}"
+      ]
+    },
+    {
+      "label": "运行测试",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "-m",
+        "unittest",
+        "-v"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "uid",
+      "type": "promptString",
+      "description": "用户编号 1–610",
+      "default": "1"
+    }
+  ]
+}
